@@ -1,0 +1,5 @@
+The app needs authentication, JSON web tokens seem to be a good de facto standard. Plus they're not tied to any one cloud provider and if we're looking to create a multicloud app that's "always on" it would seem logical that we can't tie ourselves to one cloud providers approach.
+
+So we could roll our own, and maybe one day we will but for now taking the authentication challenge to a 3rd party specialist feels like a good enough approach, for now. Auth0 is the initial choice because there seems to be a good following. Of course we then need to trust that their service is at least as robust as the one we're building.
+
+Where we're at right now is the first stages, just exploring the latest tools they provide, such as the lock.js plugin - if we can reuse as much as possible it's less for us to do. 
