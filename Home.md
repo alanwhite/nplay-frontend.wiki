@@ -10,3 +10,5 @@ Current thinking is to evolve this into a simple guest book app, to cover a numb
 - Ability for a user with a moderator role to promote feedback to the public view or reject. Explores how app roles can be managed across cloud providers
 - All the above need to consider the privacy and security model at all stages, least privilege for all functions etc.
 
+Questions needing an approach:
+- how to build circuit-breakers or switch to using functions deployed in different cloud providers in the front end code
